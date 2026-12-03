@@ -1,7 +1,7 @@
 # Agent Skills
 
 A collection of skills I've created or adapted because I needed them, and
-I think other people will find them useful too. Enjoy :)
+I think others would find them useful too. Enjoy :)
 
 ## Skills
 
