@@ -1,6 +1,7 @@
 # agent skills
 
-a collection of skills I've created or adapted because I needed them. enjoy :)
+a collection of skills I've created or adapted because it filled a purpose that I
+needed or wanted. enjoy :)
 
 ## skills
 
