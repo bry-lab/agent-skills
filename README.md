@@ -5,7 +5,7 @@ I think others would find them useful too. Enjoy :)
 
 ## Skills
 
-- [**adaptive-tutor**](./skills/adaptive-tutor/SKILL.md) -- a
+- [**adaptive-tutor**](./skills/adaptive-tutor/SKILL.md) - a
   personal tutor that breaks what you want to learn into subskills and
   rates your level in each from 0 to 5. It meets you where you are, teaches
   you a small piece, then asks questions to check your understanding.
